@@ -1,0 +1,16 @@
+{
+  "name": "ALX OS",
+  "short_name": "ALX OS",
+  "description": "Mon poste de commande : cours, devoirs, notes, bourse, golf et messages.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "any",
+  "background_color": "#02070a",
+  "theme_color": "#02070a",
+  "lang": "fr",
+  "icons": [
+    { "src": "icone-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icone-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
